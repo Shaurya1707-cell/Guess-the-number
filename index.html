@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav">
+      
+        <div class="webname">GUESS IF YOU CAN</div>
+    </div>
+    <div class="cont">
+       
+        <div class="welcom">Welcome to the game of guesses!!</div>
+    </div>
+ <div class="rullingbody">
+    
+    <div class="rules"><h1>RULES</h1>The rules of this game is pretty clear You have to guess the number between "0-100" after which the computer will give the number and also the score on the basis of how close where you to the random number.
+    <BR></BR>
+  "ONLY 1% OF THE PEOPLE ARE ACCURATE SO TRY AS HARD AS YOU CAN"
+    </div>
+    <div class="number">
+    <h3>Enter your guessed number</h3>
+    <input type="number" id="guessedinput" placeholder="Enter you number here">
+    <button onclick="checkguess()" class="button">Guess</button>
+    <p id="message"></p>
+    <p class="ans"></p>
+    <h4 class="score"></h4>
+</div>
+ </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

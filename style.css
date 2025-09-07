@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+body {
+    background-color: #c1121f;
+
+}
+
+.nav {
+    display: flex;
+    height: 60px;
+    background-color: #780000;
+    gap: 12px;
+    justify-content: center;
+}
+
+.welcom {
+    margin: 3px;
+    font-size: 57px;
+    font-family: "Bubblegum Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.webname {
+    font-size: 34px;
+    margin: 2px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    padding-bottom: 5px;
+}
+
+.cont {
+    display: flex;
+    justify-content: center;
+}
+
+.rullingbody{
+    display: flex; 
+    gap: 43px;
+    justify-content: space-evenly;
+}
+
+.number{
+    margin-right: 323px;
+    gap: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.number input{
+    color:black;
+    width: 80vh;
+    height:30px;
+    font-size: 25px;
+    border:2px solid black;
+    border-radius: 3px;
+}
+
+.rules {
+    position:relative;
+    border: 10px solid rgb(22, 54, 22);
+    padding: 0px;
+    margin: 21px 0;
+    background-color: black;
+    height: 417px;
+    width: 243px;
+    font-size: large;
+}
+
+.rules h1{
+    padding: 5px 45px;
+    margin: 15px;
+}
+
+h3{
+    font-size: 37px;
+}
+
+.button{
+    height: 26px;
+    width: 56px;
+    background-color:#000000;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+
+.message{
+    color: aqua;
+}
+
+.ans{
+    color :black;
+    font-size: larger;
+}
