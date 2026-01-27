@@ -8,14 +8,14 @@
 }
 
 body {
-    background-color: #c1121f;
+    background-color: #2bb8b3;
 
 }
 
 .nav {
     display: flex;
     height: 60px;
-    background-color: #780000;
+    background-color: #fed43f;
     gap: 12px;
     justify-content: center;
 }
@@ -58,7 +58,7 @@ body {
 }
 
 .number input{
-    color:black;
+    color: black;
     width: 80vh;
     height:30px;
     font-size: 25px;
@@ -67,11 +67,11 @@ body {
 }
 
 .rules {
-    position:relative;
+    position: relative;
     border: 10px solid rgb(22, 54, 22);
     padding: 0px;
     margin: 21px 0;
-    background-color: black;
+    background-color: #bed7d8;
     height: 417px;
     width: 243px;
     font-size: large;
@@ -95,10 +95,10 @@ h3{
 }
 
 .message{
-    color: aqua;
+    color: #e151af;
 }
 
 .ans{
-    color :black;
+    color: black;
     font-size: larger;
 }
