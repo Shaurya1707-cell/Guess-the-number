@@ -14,7 +14,7 @@ function checkguess() {
 
   attempts++;
 
-  if (attempts === 5 && guess !== number) {
+  if (attempts === 4 && guess !== number) {
     document.querySelector(".ans").innerHTML =
       "Oops! Correct Number was " + number + ". You are out of attempts!";
     message.innerHTML = "Game Over! Refresh to play again 🔄";
