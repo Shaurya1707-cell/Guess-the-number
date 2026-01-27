@@ -19,9 +19,7 @@ function checkguess() {
       "❌ Correct Number was " + number;
     message.innerHTML =
       "💀 Game Over! You are out of attempts. Please refresh 🔄";
-     let score = (5 - attempts) * 10;
-    document.querySelector(".score").innerHTML =
-    "Your score is " + score;
+
     return;
   }
 
@@ -43,7 +41,10 @@ function checkguess() {
     message.innerHTML =
       "📈 Too high! Attempts left = " + (5 - attempts);
   }
-
-
- 
 }
+   if (attempts >= 5 )
+   {
+       let score = (5 - attempts) * 10;
+    document.querySelector(".score").innerHTML =
+    "Your score is " + score;
+   }
