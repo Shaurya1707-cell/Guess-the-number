@@ -14,14 +14,19 @@ function checkguess() {
   attempts++;
 
 
-  if (attempts >= 5 && guess !== number) {
-    document.querySelector(".ans").innerHTML =
-      "❌ Correct Number was " + number;
-    message.innerHTML =
-      "💀 Game Over! You are out of attempts. Please refresh 🔄";
+if (attempts >= 5 && guess !== number) {
+  document.querySelector(".ans").innerHTML =
+    " Correct Number was " + number;
 
-    return;
-  }
+  message.innerHTML =
+    "💀 Game Over! Restarting in 3 seconds...";
+
+  document.querySelector(".score").innerHTML =
+    "Your score is 0";
+
+  setTimeout(() => {
+    location.reload();
+  }, 3000);
 
 
   if (guess === number) {
