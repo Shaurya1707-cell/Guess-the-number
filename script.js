@@ -25,11 +25,22 @@ function checkguess() {
 
 
   if (guess === number) {
-    message.innerHTML =
-      `🎉 Congratulations! You guessed it in ${attempts} attempts.
-       Refresh to play again 🔄`;
-    return;
-  }
+
+
+  message.innerHTML =
+    `🎉 Correct! You guessed it in ${attempts} attempts.
+     🏆 Score: ${score}
+     Restarting in 3 seconds...`;
+
+  document.querySelector(".score").innerHTML =
+    "Your score is " + score;
+
+  setTimeout(() => {
+    location.reload();
+  }, 3000);
+
+  return;
+}
 
  
   if (guess < number) {
@@ -48,3 +59,6 @@ function checkguess() {
     document.querySelector(".score").innerHTML =
     "Your score is " + score;
    }
+
+
+
